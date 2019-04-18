@@ -1,1 +1,7 @@
-## WeatherNet wiki
+## Dokumentation
+* [Planung](https://github.com/SchwapTobi/WeatherNet/wiki/Planung)
+* [Aufgabenverteilung](https://github.com/SchwapTobi/WeatherNet/wiki/Aufgaben)
+* [Design](https://github.com/SchwapTobi/WeatherNet/wiki/Design)
+* [Entwicklung](https://github.com/SchwapTobi/WeatherNet/wiki/Entwicklung)
+* [Testing & Feedback](https://github.com/SchwapTobi/WeatherNet/wiki/Tests)
+* [Release](https://github.com/SchwapTobi/WeatherNet/wiki/Release)
