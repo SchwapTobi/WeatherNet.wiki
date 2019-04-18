@@ -15,8 +15,13 @@ Als Wetterstation dient in unserem Prototyp ein Raspberry Pi Zero w mit folgendn
 
 Diese werden auch vorerst für den Betrieb im WeatherNet vorausgestzt. Mögliche andere Sensoren werden wenn Zeit bleibt ergänzt.
 
-### Ziel
+### Ziel:
 Das Ziel ist die Messung und das Logging der erhobenen Daten um den Prototyp für ein Netzwerk zu bilden, welches dezentral an verschiedenen Orten Wetter & Umweltdaten misst. Die Daten sollen in beliebigen Zeitintervallen aufgezeichnet werden können und an unseren Backend-Server geschickt werden um sie dann in der App [WeatherNet](https://github.com/SchwapTobi/WeatherNet) darzustellen. Dazu wird eine Internetverbindung und konstante Stromversorgung vorausgesetzt. Im Laufe unseres Projekts werden wir auch den Betrieb mit Akku-Modulen (und wenn Zeit bleibt auch mit Solar-Panels) testen um die Station eigenständig z.B im Garten mit WIFI-Empfang betreiben zu können. 
+
+### Schaltungsentwurf:
+
+### fertiger Schaltplan:
+![Schaltplan](https://github.com/SchwapTobi/WeatherNode/blob/master/Schaltplan.png)
 
 ###  Pinbelegung:
 | Sensor          | Raspberry Pin | Board Pin | Info               |
@@ -38,14 +43,8 @@ Das Ziel ist die Messung und das Logging der erhobenen Daten um den Prototyp fü
 |                 |               |           |                    |
 | **Status LED**  | Pin 13        | 22        |                    |
 
-###  Schaltplan:
-![Schaltplan](https://github.com/SchwapTobi/WeatherNode/blob/master/Schaltplan.png)
-
-
+### Case design:
 
 ###  Links:
 - [Wiki](https://github.com/SchwapTobi/WeatherNode/wiki)
 - [Demo](http://projects.tobias-schwap.at/weatherNet)
-
-  
-
