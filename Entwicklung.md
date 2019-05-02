@@ -1,11 +1,111 @@
 # Datenbeschaffung:
-## Geodaten Österreich:
+##Vorarbeit:
+
+### Geodaten Österreich:
 Detailierte PLZ: https://secure.umweltbundesamt.at/edm_portal/redaList.do
 Postleitzahlen & Bundesländer: https://www.data.gv.at/katalog/dataset/rtr_postleitzahlen
 Parser im Backend, location.ts im frontend (zum erstellen der locations)
 
-## Geocode:
+### Geocode:
 Koordinaten aus Geodaten beschaffen: https://geocode.xyz/
 location.ts im frontend (zum erstellen der locations)
+
+### Geodaten Parsen:
+Aus den zuvor vorgestellten Quellen ergeben sich so einerseits eine Liste mit über 19.000 Einträgen aller Ortschaften in Österreich. Dabei wurde auch zwischen den verschiedenen Ortschaften unterschieden, die sich eine Postleitzahl teilen (wie z.B 4040 Linz, 4040 Plesching, 4040 Pöstlingberg, ...). Leide sind in der Quelle dieser Daten (Umweltbundesamt.at) keine Geolocations und Bundesländer vermerkt.
+Also mussten wir kreativ werden:
+ Über die API der Seite geocode.xyz kann man Anfragen mit gewissen Parametern stellen.
+```javascript
+let url = 'https://geocode.xyz/' + this._zip + '+' + this._city + '?region=AT;json=1&auth=##########################';
+```
+In unserem Fall übergeben wir die Postleitzahl, sowie die Ortsbezeichnung. 
+bei ```"4040", "Pöstlingberg"``` erfolgt die Response:
+```json
+  ...
+  "alt": {
+    "loc": [
+      {
+        "longt": "14.25648",
+        "latt": "48.32726"
+        "prov": "AT",
+        "city": "Pöstlingberg",
+        "countryname": "Austria",
+        "postal": "4040",
+        "region": {},
+      },
+      {
+        "longt": "14.23469",
+        "latt": "48.31580"
+        "prov": "AT",
+        "city": "Pöstlingberg",
+        "countryname": "Austria",
+        "postal": "4048",
+        "region": {},
+      }
+    ]
+  },
+  ...
+}
+```
+Ein gutes Beispiel um die Probleme zu zeigen, die bei den meisten Adressen vorkommen. 4040 Pöstlingberg und 4048 Pöstlingberg sind zwar nur wenige Meter entfernt, doch die Koordinaten des einen Eintrags zeigen wie erwartet auf den Pöstlingberg, die anderen auf eine Nebenstraße in Oberpuchenau. Diese Ungenauigkeiten der API bzw. Inkonsistenzen im Grunddatensatz müssen wir irgendwie ausgleichen. 
+Dazu prüfen wir sowohl alle PLZ, als auch Ortsbezeichnungen der Response ab und nehmen das für uns passendste Ergebnis.
+Eine Abfrage nach den Koordinaten für unseren Ort läuft dann so ab. 
+Der DataManager ist eine Hilfsklasse zum Zusammenbasteln der Parser und zum Laden aller Ortsdaten die dann in einer Liste gespeichert werden soll, die dann einzelne ```location``` Elemente enthält.
+Eine ```location``` hält folgende Felder:
+```javascript
+export class Location {
+  private lat: number;
+  private long: number;
+  private zip: string;
+  private city: string;
+  private state: string;
+  private country: string;
+ 
+ constructor(zip: string, city: string) {
+    this.zip = zip;
+    this.city = city;
+    this.country = "AT";
+    this.setPositions();
+  }
+  ...
+  ...
+  ...
+  ...
+}
+
+Uns fehlen jedoch noch die Lat- & Long Koordinatenm, sowie das Bundesland ```state```.
+Die Geolocations holen wir über die vorher beschriebene Technik und wählen das passendste Ergebnis aus.
+Im Konstruktor wird die Methode ```setPositions()``` aufgerufen, die über die Funktion ```getJSON``` mittels Callback aufruft, durch einen einfachen ```XMLHttpRequest``` eine Verbindung zur URL der API öffnet und das Ergebnis zurückliefert.
+Dann werden einfach die gewonnenen Daten verarbeitet und die entsprechenden Felder gesetzt:
+```javascript
+setPositions() {
+    let url = 'https://geocode.xyz/' + this._zip + '+' + this._city + '?region=AT;json=1&auth=##########################';
+    var _this = this;
+    return this.getJSON(url, function (err, data) {
+        if (err !== null) {
+          console.log('Something went wrong: ' + err);
+        } else {
+          //if match is not deterministic
+          if (data.alt != null && data.alt.loc != null) {
+            console.log('[WARNING] several geo data found.. choosing the closest..')
+            //sometimes confidence is too low, look for the right postal address
+            console.log(data.alt);
+            for (let item of data.alt.loc) {
+              if (item.postal == _this._zip) {
+                console.log('[SUCCESS] found data')
+                _this._long = item.longt;
+                _this._lat = item.latt;
+                _this.setState(_this._zip);
+                console.log(_this.toString());
+                return;
+              }
+            }
+
+          } else {  //if there is only one city / zip code in the response
+            ...
+          }
+        }
+      });
+  }
+```
 
 ## Wetter APIs:
