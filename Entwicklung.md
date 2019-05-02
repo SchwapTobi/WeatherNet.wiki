@@ -25,7 +25,7 @@ bei ```"4040", "Pöstlingberg"``` erfolgt die Response:
     "loc": [
       {
         "longt": "14.25648",
-        "latt": "48.32726"
+        "latt": "48.32726",
         "prov": "AT",
         "city": "Pöstlingberg",
         "countryname": "Austria",
@@ -34,7 +34,7 @@ bei ```"4040", "Pöstlingberg"``` erfolgt die Response:
       },
       {
         "longt": "14.23469",
-        "latt": "48.31580"
+        "latt": "48.31580",
         "prov": "AT",
         "city": "Pöstlingberg",
         "countryname": "Austria",
@@ -72,7 +72,7 @@ export class Location {
   ...
 }
 
-Uns fehlen jedoch noch die Lat- & Long Koordinatenm, sowie das Bundesland ```state```.
+Uns fehlen jedoch noch die Lat und Long Koordinaten, sowie das Bundesland ```state```.
 Die Geolocations holen wir über die vorher beschriebene Technik und wählen das passendste Ergebnis aus.
 Im Konstruktor wird die Methode ```setPositions()``` aufgerufen, die über die Funktion ```getJSON``` mittels Callback aufruft, durch einen einfachen ```XMLHttpRequest``` eine Verbindung zur URL der API öffnet und das Ergebnis zurückliefert.
 Dann werden einfach die gewonnenen Daten verarbeitet und die entsprechenden Felder gesetzt:
@@ -107,5 +107,10 @@ setPositions() {
       });
   }
 ```
+Dann wird das andere JSON File von www.data.gv.at, welches alle österreichischen Postleitzahlen und die dazugehörigen Bundesländer beinhaltet benötigt. 
+So suchen wir einfach in welchem Bundesland sich die aktuelle Postleitzahl befindet (dies ist nämlich leider nicht immer Über die erste Zahl bestimmbar) und speichern die neu gewonnen Daten ebenfalls ab und erhalten folgende Ausgabe:
+```4040 Pöstlingberg: lat=48.32726, long=14.25648 (Oberösterreich, AT)```
+
+Das wiederholen wir 19.000 mal und erhalten so unsere vollständige Liste aller österreichischen Städte, Gemeinden und Ortschaften mit eignen Postleitzahlen, deren Bundesland, sowie Geolocation.
 
 ## Wetter APIs:
