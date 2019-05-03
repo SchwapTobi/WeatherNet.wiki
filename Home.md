@@ -1,6 +1,6 @@
 ## Dokumentation
 * [Planung](https://github.com/SchwapTobi/WeatherNet/wiki/Planung)
-* [Aufgabenverteilung](https://github.com/SchwapTobi/WeatherNet/wiki/Aufgaben)
+* [Aufgabenverteilung](https://github.com/SchwapTobi/WeatherNet/wiki/Aufgabenverteilung)
 * [Design](https://github.com/SchwapTobi/WeatherNet/wiki/Design)
 * [Entwicklung](https://github.com/SchwapTobi/WeatherNet/wiki/Entwicklung)
 * [Wetterstation](https://github.com/SchwapTobi/WeatherNet/wiki/WeatherNode)
