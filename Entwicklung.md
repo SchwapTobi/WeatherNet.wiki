@@ -155,3 +155,7 @@ Die Ergebnisse speichern wir in einem JSON-File, welches alle Locations Österre
 Diese Informationen werden später entweder direkt aus dem File gelesen, oder wenn genug Zeit bleibt durch eine REST-API per ```GET``` Request zugänglich gemacht.
 
 ## Wetter APIs:
+TODO: was haben wir gesucht, welche apis haben wir gefunden welche sind für uns sinnvoll
+
+### OpenWeatherAPI
+Verwendung, Requests, Responses, usw.
