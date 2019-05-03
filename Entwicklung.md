@@ -1,15 +1,19 @@
 # Datenbeschaffung:
-##Vorarbeit:
+
+## Vorarbeit:
+
 TODO
 
 ### Geodaten Österreich:
-Auf der Suche nach den Grunddaten haben wir folgende Quellen gefunden:
-* Detailierte PLZ: [secure.umweltbundesamt.at](https://secure.umweltbundesamt.at/edm_portal/redaList.do;jsessionid=E7B22AD3C3FB659A9C8B12F275D510B1.edmportalnode01?seqCode=598c5vaxpkprtj&display=plain)
-  TODO ERKLÄRUNG, VERÖFFENTLICHUNG & LIZENZ
 
-* Postleitzahlen & Bundesländer: [data.gv.at](https://www.data.gv.at/katalog/dataset/rtr_postleitzahlen)
+Auf der Suche nach den Grunddaten haben wir folgende Quellen gefunden:
+
+- Detailierte PLZ: [secure.umweltbundesamt.at](https://secure.umweltbundesamt.at/edm_portal/redaList.do;jsessionid=E7B22AD3C3FB659A9C8B12F275D510B1.edmportalnode01?seqCode=598c5vaxpkprtj&display=plain)
+  TODO ERKLÄRUNG, VERÖFFENTLICHUNG & LIZENZ
+- Postleitzahlen & Bundesländer: [data.gv.at](https://www.data.gv.at/katalog/dataset/rtr_postleitzahlen)
   Zur Verfügung gestellt von der RTR-GmbH unter der Creative Commons 4.0 Lizenz.
   Liefert folgende Daten:
+
 ```JSON
    {
       "plz": 1000,
@@ -23,24 +27,32 @@ Auf der Suche nach den Grunddaten haben wir folgende Quellen gefunden:
       "postfach": "Ja"
    }
 ```
-  
+
 
 
 Parser im Backend, location.ts im frontend (zum erstellen der locations)
 
-### Geocode:
-Koordinaten aus Geodaten beschaffen: https://geocode.xyz/
-location.ts im frontend (zum erstellen der locations)
+
+
+### Ortschaften parsen: 
+
+TODO PHILLIP: Parser erklären, Code samples, basics usw, lib
+
+
 
 ### Geodaten Parsen:
+
 Aus den zuvor vorgestellten Quellen ergeben sich so einerseits eine Liste mit über 19.000 Einträgen aller Ortschaften in Österreich. Dabei wurde auch zwischen den verschiedenen Ortschaften unterschieden, die sich eine Postleitzahl teilen (wie z.B 4040 Linz, 4040 Plesching, 4040 Pöstlingberg, ...). Leide sind in der Quelle dieser Daten (Umweltbundesamt.at) keine Geolocations und Bundesländer vermerkt.
 Also mussten wir kreativ werden:
  Über die API der Seite geocode.xyz kann man Anfragen mit gewissen Parametern stellen.
+
 ```javascript
 let url = 'https://geocode.xyz/' + this._zip + '+' + this._city + '?region=AT;json=1&auth=##########################';
 ```
+
 In unserem Fall übergeben wir die Postleitzahl, sowie die Ortsbezeichnung. 
 bei ```"4040", "Pöstlingberg"``` erfolgt die Response:
+
 ```json
   ...
   "alt": {
@@ -68,11 +80,13 @@ bei ```"4040", "Pöstlingberg"``` erfolgt die Response:
   ...
 }
 ```
+
 Ein gutes Beispiel um die Probleme zu zeigen, die bei den meisten Adressen vorkommen. 4040 Pöstlingberg und 4048 Pöstlingberg sind zwar nur wenige Meter entfernt, doch die Koordinaten des einen Eintrags zeigen wie erwartet auf den Pöstlingberg, die anderen auf eine Nebenstraße in Oberpuchenau. Diese Ungenauigkeiten der API bzw. Inkonsistenzen im Grunddatensatz müssen wir irgendwie ausgleichen. 
 Dazu prüfen wir sowohl alle PLZ, als auch Ortsbezeichnungen der Response ab und nehmen das für uns passendste Ergebnis.
 Eine Abfrage nach den Koordinaten für unseren Ort läuft dann so ab. 
 Der DataManager ist eine Hilfsklasse zum Zusammenbasteln der Parser und zum Laden aller Ortsdaten die dann in einer Liste gespeichert werden soll, die dann einzelne ```location``` Elemente enthält.
 Eine ```location``` hält folgende Felder:
+
 ```javascript
 export class Location {
   private lat: number;
@@ -99,6 +113,7 @@ Uns fehlen jedoch noch die Lat und Long Koordinaten, sowie das Bundesland ```sta
 Die Geolocations holen wir über die vorher beschriebene Technik und wählen das passendste Ergebnis aus.
 Im Konstruktor wird die Methode ```setPositions()``` aufgerufen, die über die Funktion ```getJSON``` mittels Callback aufruft, durch einen einfachen ```XMLHttpRequest``` eine Verbindung zur URL der API öffnet und das Ergebnis zurückliefert.
 Dann werden einfach die gewonnenen Daten verarbeitet und die entsprechenden Felder gesetzt:
+
 ```javascript
 setPositions() {
     let url = 'https://geocode.xyz/' + this._zip + '+' + this._city + '?region=AT;json=1&auth=##########################';
@@ -130,6 +145,7 @@ setPositions() {
       });
   }
 ```
+
 Dann wird das andere JSON File von www.data.gv.at, welches alle österreichischen Postleitzahlen und die dazugehörigen Bundesländer beinhaltet benötigt. 
 So suchen wir einfach in welchem Bundesland sich die aktuelle Postleitzahl befindet (dies ist nämlich leider nicht immer Über die erste Zahl bestimmbar) und speichern die neu gewonnen Daten ebenfalls ab und erhalten folgende Ausgabe:
 ```4040 Pöstlingberg: lat=48.32726, long=14.25648 (Oberösterreich, AT)```
