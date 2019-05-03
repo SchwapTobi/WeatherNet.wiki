@@ -112,5 +112,7 @@ So suchen wir einfach in welchem Bundesland sich die aktuelle Postleitzahl befin
 ```4040 Pöstlingberg: lat=48.32726, long=14.25648 (Oberösterreich, AT)```
 
 Das wiederholen wir 19.000 mal und erhalten so unsere vollständige Liste aller österreichischen Städte, Gemeinden und Ortschaften mit eignen Postleitzahlen, deren Bundesland, sowie Geolocation.
+Die Ergebnisse speichern wir in einem JSON-File, welches alle Locations Österreichs mit deren Postleitzahl, Ortsbezeichnung, Geokoordinaten und Bundesland anzeigt. 
+Diese Informationen werden später entweder direkt aus dem File gelesen, oder wenn genug Zeit bleibt durch eine REST-API per ```GET``` Request zugänglich gemacht.
 
 ## Wetter APIs:
