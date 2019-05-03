@@ -1,5 +1,20 @@
 # Design
 ## Icons
+Sonne: bild einfügen ```<ion-icon name="sunny"></ion-icon>```
+
+Sonne mit Wolken: <ion-icon name="partly-sunny"></ion-icon>
+
+Wolken: <ion-icon name="cloudy"></ion-icon>
+
+Regen: <ion-icon name="rainy"></ion-icon>
+
+Gewitter: <ion-icon name="flash"></ion-icon>
+
+Schnee: <ion-icon name="snow"></ion-icon>
+
+klare Nacht: <ion-icon name="moon"></ion-icon>
+
+bewölkte Nacht: <ion-icon name="cloudy-night"></ion-icon>
 
 ## Farben
 Um die Icons attraktiv zu gestalten haben bekommen sie, abhängig von der jeweiligen Wetterlage, eine Farbe zugewiesen.
