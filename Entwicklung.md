@@ -1,9 +1,31 @@
 # Datenbeschaffung:
 ##Vorarbeit:
+TODO
 
 ### Geodaten Österreich:
-Detailierte PLZ: https://secure.umweltbundesamt.at/edm_portal/redaList.do
-Postleitzahlen & Bundesländer: https://www.data.gv.at/katalog/dataset/rtr_postleitzahlen
+Auf der Suche nach den Grunddaten haben wir folgende Quellen gefunden:
+* Detailierte PLZ: [secure.umweltbundesamt.at](https://secure.umweltbundesamt.at/edm_portal/redaList.do;jsessionid=E7B22AD3C3FB659A9C8B12F275D510B1.edmportalnode01?seqCode=598c5vaxpkprtj&display=plain)
+  TODO ERKLÄRUNG, VERÖFFENTLICHUNG & LIZENZ
+
+* Postleitzahlen & Bundesländer: [data.gv.at](https://www.data.gv.at/katalog/dataset/rtr_postleitzahlen)
+  Zur Verfügung gestellt von der RTR-GmbH unter der Creative Commons 4.0 Lizenz.
+  Liefert folgende Daten:
+```JSON
+   {
+      "plz": 1000,
+      "ort": "Wien",
+      "bundesland": "W",
+      "gueltigab": "2009-08-01",
+      "gueltigbis": null,
+      "plztyp": "PLZ-Postfach",
+      "internextern": "extern",
+      "adressierbar": "Nein",
+      "postfach": "Ja"
+   }
+```
+  
+
+
 Parser im Backend, location.ts im frontend (zum erstellen der locations)
 
 ### Geocode:
