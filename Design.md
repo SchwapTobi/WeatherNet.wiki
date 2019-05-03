@@ -12,6 +12,7 @@ Wolken #78909C
 
 Regen #4FC3F7
 ![](https://github.com/SchwapTobi/WeatherNet/blob/master/Doku/Planung/Regen%20neu.PNG)
+
 Gewitter #616161
 
 Schnee #E1F5FE
