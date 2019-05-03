@@ -93,6 +93,7 @@ export class Location {
   ...
   ...
 }
+```
 
 Uns fehlen jedoch noch die Lat und Long Koordinaten, sowie das Bundesland ```state```.
 Die Geolocations holen wir über die vorher beschriebene Technik und wählen das passendste Ergebnis aus.
