@@ -170,4 +170,37 @@ Wir haben uns, auch aufgrund der guten Dokumentation, für OpenWeatherMap entsch
 
 
 ### OpenWeatherAPI
+
+OpenWeatherMap verlangt die Benutzung eines API-Keys. Dieser wird jeder Anfrage angehängt:
+
+- <http://api.openweathermap.org/data/2.5/forecast?id=524901&APPID={APIKEY}>
+
+Diese Abfrage liefert die Vorschau für die Stadt mit der ID 524901.
+
+- [api.openweathermap.org/data/2.5/weather?id=2172797](http://samples.openweathermap.org/data/2.5/weather?id=2172797&appid=b6907d289e10d714a6e88b30761fae22)
+
+Diese Abfrage liefert das Wetter für die Stadt mit der ID 2172797
+
+ 
+
+- [api.openweathermap.org/data/2.5/weather?lat=35&lon=139](http://samples.openweathermap.org/data/2.5/weather?lat=35&lon=139&appid=b6907d289e10d714a6e88b30761fae22)
+
+Beispiel-Antwort :
+
+```json
+{"coord":{"lon":139,"lat":35},
+"sys":{"country":"JP","sunrise":1369769524,"sunset":1369821049},
+"weather":[{"id":804,"main":"clouds","description":"overcast clouds","icon":"04n"}],
+"main":{"temp":289.5,"humidity":89,"pressure":1013,"temp_min":287.04,"temp_max":292.04},
+"wind":{"speed":7.31,"deg":187.002},
+"rain":{"3h":0},
+"clouds":{"all":92},
+"dt":1369824698,
+"id":1851632,
+"name":"Shuzenji",
+"cod":200}
+ 
+```
+
+Diese Abfrage liefert das Wetter nach Koordinaten (Latitude & Longitude)
 Verwendung, Requests, Responses, usw.
