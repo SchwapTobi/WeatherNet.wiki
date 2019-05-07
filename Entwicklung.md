@@ -160,7 +160,7 @@ Alle 3 bieten kostenlosen Zugang zu ihrer API. Kommerzielle Modelle bieten selbs
 
 TABLE TODO
 
-#Fazit:
+# Fazit:
 Die mit Abstand meisten Abfragen lässt OpenWeatherMap zu, mit 60 in der Minute. Bezüglich Vorschau sind alle einigermaßen ident, wobei 16 Tage (Weatherbit.io) das Maximum ist. Apixu hat den Vorteil, dass es die Möglichkeit bietet 7 Tage zurückzublicken, allerdings sind 10.000 Anfragen im Monat im Vergleich sehr wenig.
 Wir haben uns, auch aufgrund der guten Dokumentation, für OpenWeatherMap entschieden. Neben den Vorteil seitens der Dokumentation, hat uns die hohe Anzahl der Abfragen überzeugt.
 
