@@ -203,4 +203,16 @@ Beispiel-Antwort :
 ```
 
 Diese Abfrage liefert das Wetter nach Koordinaten (Latitude & Longitude)
-Verwendung, Requests, Responses, usw.
+
+
+- https://api.openweathermap.org/data/2.5/weather?zip={zip code},{country code}
+
+Um nach PLZ zu suchen, ist zsätzlich der Ländercode notwenidg
+
+Die Antwort ist standardmäßig im JSON-Format, weiters werden unterstützt
+
+\-        HTML:   &mode=html
+
+\-        XML:     &mode=xml
+
+beim Anhängen der Anfrage.
