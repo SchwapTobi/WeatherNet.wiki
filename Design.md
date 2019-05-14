@@ -53,4 +53,29 @@ bewölkte Nacht: #263238<br/>
 
 ## Videos
 
+Sonne:<br/> Name: "Long Mountain Shot", Author: Harry, Licence: Royalty-Free, Link: https://www.videvo.net/video/long-mountain-shot/2235/ <br/>
+Name: "Bokeh Light Rays", Author: Videvo, Licence: Creative Commons 3.0 Attribution, Link: https://www.videvo.net/video/bokeh-light-rays/214/
+
+Sonne mit Wolken: <br/>
+Name: "Blue Sky and Clouds", Author: Videvo, Licence: Royalty-Free, Link: https://www.videvo.net/video/blue-sky-and-clouds-timelapse/2299/
+
+Wolken:<br/>
+Name: "Epic Cloud Time Lapse", Author: Beachfront, Licence: Creative Commons 3.0 Unported (CC BY 3.0), Link: https://www.videvo.net/video/epic-cloud-time-lapse/3079/
+
+Regen:<br/>
+Name: "Macro Raindrops 2", Author: Videvo, Licence: Royalty-Free, Link: https://www.videvo.net/video/macro-raindrops-2/3654/
+
+Gewitter:<br/>
+Name: "Lightning Strike", Author: Elsa Luebing, Licence: Royalty-Free, Link: https://www.videvo.net/video/lightning-strike/5350/ <br/>
+Name: "Lightning On a Grey Sky", Author: Elsa Luebing, Licence: Royalty-Free, Link: https://www.videvo.net/video/lightning-on-a-grey-sky/5351/
+
+Schnee: <br/>
+Name: "White Swirling Particles", Author: Videvo, Licence: Royalty-Free, Link: https://www.videvo.net/video/white-swirling-particles-on-a-blue-background/5718/
+
+klare Nacht:<br/>
+Name: "Milky Way 1", Author: Videvo, Licence: Royalty-Free, Link: https://www.videvo.net/video/milky-way-1/1317/
+
+bewölkte Nacht:<br/>
+Name: "Moon in Cloudy Night Sky", Author: Eggert Gunnarsson, Licence: Royalty-Free, Link: https://www.videvo.net/video/moon-in-cloudy-night-sky/2898/
+
 ## Todo
