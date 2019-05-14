@@ -1,20 +1,28 @@
 # Design
 ## Icons
-Sonne: bild einfügen ```<ion-icon name="sunny"></ion-icon>```
+Sonne: ```<ion-icon name="sunny"></ion-icon>```<br/>
+![](https://github.com/SchwapTobi/WeatherNet/blob/master/Doku/Planung/Icons/Sonne.PNG)
 
-Sonne mit Wolken: ```<ion-icon name="partly-sunny"></ion-icon>```
+Sonne mit Wolken: ```<ion-icon name="partly-sunny"></ion-icon>```<br/>
+![](https://github.com/SchwapTobi/WeatherNet/blob/master/Doku/Planung/Icons/Sonne%20mit%20Wolken.PNG)
 
-Wolken: ```<ion-icon name="cloudy"></ion-icon>```
+Wolken: ```<ion-icon name="cloudy"></ion-icon>```<br/>
+![](https://github.com/SchwapTobi/WeatherNet/blob/master/Doku/Planung/Icons/Wolken.PNG)
 
-Regen: ```<ion-icon name="rainy"></ion-icon>```
+Regen: ```<ion-icon name="rainy"></ion-icon>```<br/>
+![](https://github.com/SchwapTobi/WeatherNet/blob/master/Doku/Planung/Icons/Regen.PNG)
 
-Gewitter: ```<ion-icon name="flash"></ion-icon>```
+Gewitter: ```<ion-icon name="flash"></ion-icon>``` <br/>
+![](https://github.com/SchwapTobi/WeatherNet/blob/master/Doku/Planung/Icons/Gewitter.PNG)
 
-Schnee: ```<ion-icon name="snow"></ion-icon>```
+Schnee: ```<ion-icon name="snow"></ion-icon>```<br/>
+![](https://github.com/SchwapTobi/WeatherNet/blob/master/Doku/Planung/Icons/Schnee.PNG)
 
-klare Nacht: ```<ion-icon name="moon"></ion-icon>```
+klare Nacht: ```<ion-icon name="moon"></ion-icon>```<br/>
+![](https://github.com/SchwapTobi/WeatherNet/blob/master/Doku/Planung/Icons/Nacht.PNG)
 
-bewölkte Nacht: ```<ion-icon name="cloudy-night"></ion-icon>```
+bewölkte Nacht: ```<ion-icon name="cloudy-night"></ion-icon>```<br/>
+![](https://github.com/SchwapTobi/WeatherNet/blob/master/Doku/Planung/Icons/bew%C3%B6lkte%20Nacht.PNG)
 
 ## Farben
 Um die Icons attraktiv zu gestalten haben bekommen sie, abhängig von der jeweiligen Wetterlage, eine Farbe zugewiesen.
