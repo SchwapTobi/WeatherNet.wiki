@@ -10,7 +10,7 @@ Zum Schluss wurde der Code noch getestet und falls Fehler aufgetreten sind wurde
 
 
 ## Zusammenarbeit:
-Wir haben uns ein paar Mal für ein paar Stunden zusammengesetzt, um das Projekt auszuarbeiten. Einmal für das Brainstorming, dann für die MockUps und dann noch einmal für die genauere Aufteilung der Entwicklungsarbeiten und Ausarbeitung des Projekts. 
+Wir haben uns ein paar Mal für ein paar Stunden zusammengesetzt, um das Projekt auszuarbeiten. Einmal für das Brainstorming, dann für die MockUps, einmal für das Aussuchen der Icons und Backgroundvideos und dann noch einmal für die genauere Aufteilung der Entwicklungsarbeiten und Ausarbeitung des Projekts. 
 
 Um unsere Zusammenarbeit während der Entwicklungsarbeit zu optimieren entschieden wir uns für die agile Entwicklungsmethode Kanban. Da wir aber kein gemeinsames Büro haben, behalfen wir uns mit dem digitalen Kanban Tool Trello. So konnte jeder auf seinem eigenen Laptop Tasks erstellen, oder verschieben. Alle griffen auf dasselbe Board zu. So waren alle noch ausständigen Aufgaben schnell ersichtlich.
 
