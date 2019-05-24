@@ -1,5 +1,5 @@
 # Aufgabenverteilung & Projektphasen
-TODO: Wie wird geplant (brainstorm, ideenfinden, use case analysen, blablabla)
+Als wir am Anfang unseres Projekts standen, mussten erst mal Ideen gesammelt werden. Wir veranlassten ein Brainstorming. Ziel war es etwas zu erschaffen, was es noch nicht gab. Somit kam uns die Idee mit einer Wetter App. In herkömmlichen Wetter Apps werden meist nur punktuelle Messungen einbezogen und graphisch dargestellt, sowie Prognosen angezeigt. Wir möchten dieses Konzept erweitern, in dem die bestehenden Datensätze, mit den Messungen eigener Wetterstationen ergänzen.
 
 ## Planung:
 TODO: ein paar sätzte: was wird geplant (zuerst mockups, dann prototyp, dann entwicklung, dann testing, dann bug fixes..)
