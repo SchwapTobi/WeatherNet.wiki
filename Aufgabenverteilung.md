@@ -12,7 +12,11 @@ Zum Schluss wurde der Code noch getestet und falls Fehler aufgetreten sind wurde
 ## Zusammenarbeit:
 Wir haben uns ein paar Mal für ein paar Stunden zusammengesetzt, um das Projekt auszuarbeiten. Einmal für das Brainstorming, dann für die MockUps, einmal für das Aussuchen der Icons und Backgroundvideos und dann noch einmal für die genauere Aufteilung der Entwicklungsarbeiten und Ausarbeitung des Projekts. 
 
-Um unsere Zusammenarbeit während der Entwicklungsarbeit zu optimieren entschieden wir uns für die agile Entwicklungsmethode Kanban. Da wir aber kein gemeinsames Büro haben, behalfen wir uns mit dem digitalen Kanban Tool Trello. So konnte jeder auf seinem eigenen Laptop Tasks erstellen, oder verschieben. Alle griffen auf dasselbe Board zu. So waren alle noch ausständigen Aufgaben schnell ersichtlich.
+Um unsere Zusammenarbeit während der Entwicklungsarbeit zu optimieren entschieden wir uns für die agile Entwicklungsmethode Kanban. Da wir aber kein gemeinsames Büro haben, behalfen wir uns mit dem digitalen Kanban Tool [Trello](https://trello.com/). So konnte jeder auf seinem eigenen Laptop Tasks erstellen, oder verschieben. Alle griffen auf dasselbe Board zu. So waren alle noch ausständigen Aufgaben schnell ersichtlich.
+
+Hier ein Ausschnitt unseres Boards kurz nach Erstellung der MockUps:
+![](https://github.com/SchwapTobi/WeatherNet/blob/master/Doku/Planung/kanban.png)
+
 
 ## Einführung in Kanban:
 Um den Workflow zu optimieren und nicht den Überblick zu verlieren, was noch zu tun ist, haben wir ein Kanban Board angelegt, auf dem alles geplant wird.
@@ -23,6 +27,5 @@ Zuerst werden die Phasen des Board eingeteilt. Nach der Anforderungsanalyse habe
 |-----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|-------------------------------|
 | Backlog & TODO für die Wetterstation und alle Aufgaben die noch erledigt werden müssen. | Backlog & TODO für die App an sich  und alle Aufgaben die noch erledigt werden müssen. | Tasks die gerade bearbeitet werden, Teammitglied Markiert seinen Task mit seiner Farbe | Tasks die noch getestet werden müssen. Fixes entweder direkt implementieren oder mit Kommentar auf WiP Schieben. Wenn alles funktioniert wie es soll auf Done setzen. | Bereits dokumentierte Aufgaben | Alle abgeschlossenen Aufgaben |
 
-Wir benutzen das Kanban-Tool [Trello](https://trello.com/), in dem wir dann auch schon die ersten Tasks eintragen können:
-![](https://github.com/SchwapTobi/WeatherNet/blob/master/Doku/Planung/kanban.png)
+
 
