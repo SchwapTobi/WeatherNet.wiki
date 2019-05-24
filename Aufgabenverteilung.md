@@ -2,7 +2,10 @@
 Als wir am Anfang unseres Projekts standen, mussten erst mal Ideen gesammelt werden. Wir veranlassten ein Brainstorming. Ziel war es etwas zu erschaffen, was es noch nicht gab. Somit kam uns die Idee mit einer Wetter App. In herkömmlichen Wetter Apps werden meist nur punktuelle Messungen einbezogen und graphisch dargestellt, sowie Prognosen angezeigt. Wir möchten dieses Konzept erweitern, in dem die bestehenden Datensätze, mit den Messungen eigener Wetterstationen ergänzen.
 
 ## Planung:
-TODO: ein paar sätzte: was wird geplant (zuerst mockups, dann prototyp, dann entwicklung, dann testing, dann bug fixes..)
+Als erstes haben wir MockUps der einzelnen User Ansichten auf Papier erstellen (siehe Kapitel „Planung“). Grobe Skizzen für uns, die schnell und einfach beschreiben sollen, was nachher implementiert wird. Manche MockUps haben wir auch wieder verworfen. Als wir uns auf die Ansichten geeinigt haben, haben wir die MockUps noch einmal sauberer und gut lesbar für jeden erstellt. Um es dennoch in eine finale Version zu bringen, bedienten wir uns Figma und erstellten die MockUps digital.
+Daraufhin ging es an die Entwicklung. Nähere Ausführung dazu im Kapitel „Entwicklung“
+Zum Schluss wurde der Code noch getestet und falls Fehler aufgetreten sind wurden diese behoben.
+
 
 ## Zusammenarbeit:
 TODO: wie sprechen wir uns ab, Tasks zuteilen, KANBAN!!!!!! AGILE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! yeah boi
