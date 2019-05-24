@@ -3,7 +3,9 @@ Als wir am Anfang unseres Projekts standen, mussten erst mal Ideen gesammelt wer
 
 ## Planung:
 Als erstes haben wir MockUps der einzelnen User Ansichten auf Papier erstellen (siehe Kapitel „Planung“). Grobe Skizzen für uns, die schnell und einfach beschreiben sollen, was nachher implementiert wird. Manche MockUps haben wir auch wieder verworfen. Als wir uns auf die Ansichten geeinigt haben, haben wir die MockUps noch einmal sauberer und gut lesbar für jeden erstellt. Um es dennoch in eine finale Version zu bringen, bedienten wir uns Figma und erstellten die MockUps digital.
-Daraufhin ging es an die Entwicklung. Nähere Ausführung dazu im Kapitel „Entwicklung“
+
+Daraufhin ging es an die Entwicklung. Nähere Ausführung dazu im Kapitel „Entwicklung“.
+
 Zum Schluss wurde der Code noch getestet und falls Fehler aufgetreten sind wurden diese behoben.
 
 
