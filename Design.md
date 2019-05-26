@@ -58,6 +58,7 @@ bewölkte Nacht: #263238<br/>
 <br>
 Die Temperaturanzeige wird je nach Grad Celsius eingefärbt. <br>
 
+<br>
 Bei über 30°C: #8b0000 <br>
 zwischen 30°C und 27.5°C: #e40000 <br>
 zwischen 27.5°C und 25°C: #ff4500 <br>
