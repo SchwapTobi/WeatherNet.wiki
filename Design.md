@@ -26,26 +26,7 @@ klare Nacht: ```<ion-icon name="moon"></ion-icon>```<br/>
 bewölkte Nacht: ```<ion-icon name="cloudy-night"></ion-icon>```<br/>
 ![](https://github.com/SchwapTobi/WeatherNet/blob/master/Doku/Planung/Icons/bew%C3%B6lkte%20Nacht.PNG)
 
-Um diesen noch Farbe zu verleihen, werden die Icons je nach Temperatur gefärbt.
 
-Bei über 30°C: #8b0000 <br>
-zwischen 30°C und 27.5°C: #e40000 <br>
-zwischen 27.5°C und 25°C: #ff4500 <br>
-zwischen 25°C und 22.5°C: #ff6f00 <br>
-zwischen 22.5°C und 20°C: #ffa500 <br>
-zwischen 20°C und 17.5°C: #ffcd00 <br>
-zwischen 17.5°C und 15°C: #ffff00 <br>
-zwischen 15°C und 12.5°C: #cdff00 <br>
-zwischen 12.5°C und 10°C: #a8cb66 <br>
-zwischen 10°C und 5°C: #ddeebe <br>
-zwischen 5°C und 0°C: #d1e0f1 <br>
-zwischen 0°C und -5°C: #99c4f5 <br>
-zwischen -5°C und -10°C: #99a7f5 <br>
-zwischen -10°C und -15°C: #455acd <br>
-zwischen -15°C und -20°C: #a05ede <br>
-zwischen -20°C und -25°C: #8322de <br>
-zwischen -25°C und -30°C: #36115a <br>
-alles unter -30°C: #1d0a30
 
 ## Farben
 Um die Icons attraktiv zu gestalten haben bekommen sie, abhängig von der jeweiligen Wetterlage, eine Farbe zugewiesen.
@@ -73,6 +54,28 @@ klare Nacht: #01579B<br/>
 
 bewölkte Nacht: #263238<br/>
 ![](https://github.com/SchwapTobi/WeatherNet/blob/master/Doku/Planung/doku_design/bew%C3%B6lkte%20Nacht.png)
+
+<br>
+Die Temperaturanzeige wird je nach Grad Celsius eingefärbt. <br>
+
+Bei über 30°C: #8b0000 <br>
+zwischen 30°C und 27.5°C: #e40000 <br>
+zwischen 27.5°C und 25°C: #ff4500 <br>
+zwischen 25°C und 22.5°C: #ff6f00 <br>
+zwischen 22.5°C und 20°C: #ffa500 <br>
+zwischen 20°C und 17.5°C: #ffcd00 <br>
+zwischen 17.5°C und 15°C: #ffff00 <br>
+zwischen 15°C und 12.5°C: #cdff00 <br>
+zwischen 12.5°C und 10°C: #a8cb66 <br>
+zwischen 10°C und 5°C: #ddeebe <br>
+zwischen 5°C und 0°C: #d1e0f1 <br>
+zwischen 0°C und -5°C: #99c4f5 <br>
+zwischen -5°C und -10°C: #99a7f5 <br>
+zwischen -10°C und -15°C: #455acd <br>
+zwischen -15°C und -20°C: #a05ede <br>
+zwischen -20°C und -25°C: #8322de <br>
+zwischen -25°C und -30°C: #36115a <br>
+alles unter -30°C: #1d0a30
 
 ## Videos
 Um den Hintergrund beim Home-Bildschirm interessant zu gestalten, haben wir Videos zur jeweiligen Wetterlage verwendet. Diese laufen in einer Endlosschleife.
