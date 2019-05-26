@@ -101,5 +101,3 @@ Name: "Milky Way 1", Author: Videvo, Licence: Royalty-Free, Link: https://www.vi
 
 bewölkte Nacht:<br/>
 Name: "Moon in Cloudy Night Sky", Author: Eggert Gunnarsson, Licence: Royalty-Free, Link: https://www.videvo.net/video/moon-in-cloudy-night-sky/2898/
-
-## Todo
