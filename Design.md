@@ -26,7 +26,7 @@ klare Nacht: ```<ion-icon name="moon"></ion-icon>```<br/>
 bewölkte Nacht: ```<ion-icon name="cloudy-night"></ion-icon>```<br/>
 ![](https://github.com/SchwapTobi/WeatherNet/blob/master/Doku/Planung/Icons/bew%C3%B6lkte%20Nacht.PNG)
 
-Um diesen noch Farbe zu verleihen, werden die Icons je nach Temperatur eingefärbt.
+Um diesen noch Farbe zu verleihen, werden die Icons je nach Temperatur gefärbt.
 
 Bei über 30°C: #8b0000 <br>
 zwischen 30°C und 27.5°C: #e40000 <br>
@@ -75,7 +75,7 @@ bewölkte Nacht: #263238<br/>
 ![](https://github.com/SchwapTobi/WeatherNet/blob/master/Doku/Planung/doku_design/bew%C3%B6lkte%20Nacht.png)
 
 ## Videos
-Um den Um den 
+Um den Hintergrund beim Home-Bildschirm interessant zu gestalten, haben wir Videos zur jeweiligen Wetterlage verwendet. Diese laufen in einer Endlosschleife.
 
 Sonne:<br/> Name: "Long Mountain Shot", Author: Harry, Licence: Royalty-Free, Link: https://www.videvo.net/video/long-mountain-shot/2235/ <br/>
 Name: "Bokeh Light Rays", Author: Videvo, Licence: Creative Commons 3.0 Attribution, Link: https://www.videvo.net/video/bokeh-light-rays/214/
