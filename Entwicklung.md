@@ -38,7 +38,28 @@ Parser im Backend, location.ts im frontend (zum erstellen der locations)
 
 ### Ortschaften parsen: 
 
-Da wir verschieden Dateien (.json, .csv) mit für uns nützlichen Informationen hatten, musste wir eine Möglichkeit schaffen, um diese in eine Datei zusammenzufassen. Dafür wurde ein Parser implementiert. Somit sind alle relevanten Daten in einem .json Dokument, mit unserem JSON-Objekt zusammengefasst.
+Die ursprünglich als im .csv-Format verfügbaren Daten (Koordinaten für PLZ) von csv-geodate.de wurden zwecks einfacherer Handhabung in das .txt-Format konvertiert.
+Alle anderen Dateien sind im .json-Format gehalten.
+
+Der Parser dient dazu all diese Datensätze, nach für uns relevante Datenpunkte zu filtern und in ein eigenes .json-Objekt zu bringen, welche kombiniert in einer .json-Datei als Array gesammelt werden.
+Unser Objekt beinhaltet folgendes (hier das Java-Äquivalent):
+```java
+public final class Location {
+
+    private String id;
+    private String name;
+    private String state;
+    private final String country = "AT";
+    private int zipCode;
+    private double latitude = 0;
+    private double longitude = 0;
+
+…
+getter & setter
+…
+}
+```
+
 
 ### Geodaten Parsen:
 
