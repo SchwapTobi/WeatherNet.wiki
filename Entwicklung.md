@@ -300,6 +300,11 @@ Dann haben wir uns an den Mockups orientiert und die benötigten Pages erstellt.
 
 ### Suche:
 
+Der Tab „Suche“ besteht hauptsächlich aus zwei Komponenten: Suchleiste und einer Liste. Die Suchleiste unterscheidet bei der Eingabe zwischen PLZ und Ortschafts- und Städtenamen. Je nach Eingabe werden die Ergebnisse in der Liste angezeigt. Die Ergebnisse sind links jeweils von einem Pin flankiert.<br>
+Sobald ein Char in die Suchleiste getippt wird, werden alle Gemeinden bzw. PLZs, welche an jeweiliger Stelle mit dem eingegeben Char übereinstimmen aufgelistet. Der durchsuchten Datensatz ist der gesamt vorhandene Datensatz. <br>
+Nach klick auf einen Listeneintrag werden die jeweiligen Wetterdaten angezeigt.
+
+
 ### Kartenansicht:
 
 ### Wetter-Page:
