@@ -216,3 +216,26 @@ Die Antwort ist standardmäßig im JSON-Format, weiters werden unterstützt
 \-        XML:     &mode=xml
 
 beim Anhängen der Anfrage.
+
+## App-Entwicklung:
+
+### Framework:
+Das Ionic-Framework basiert auf Angular und bietet viele Module, die speziell für die Entwicklung für mobile Endgeräte optimiert sind. So stehen einem eine Vielzahl an Components zur Verfügung, die dank Ionic einfach in HTML verwendet werden können. 
+Programmiert wird in Typescript, das das Entwickeln viel angenehmer gestaltet als plain Javascript (in Hinsicht auf Deklarationen, Typsicherheit, Laufzeitfehler, Modularität, usw..). Pro page wird je mindestens eine HTML und eine TS Datei benötigt, die Styles werden in einer SCSS bzw CSS Datei gespeichert.
+
+### Pages:
+Dann haben wir uns an den Mockups orientiert und die benötigten Pages erstellt. 
+
+### Daten:
+
+### Node-Page:
+
+### Suche:
+
+### Kartenansicht:
+
+### Wetter-Page:
+
+
+
+
