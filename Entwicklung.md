@@ -1,8 +1,8 @@
 # Datenbeschaffung:
 
 ## Vorarbeit:
-
-TODO
+Nachdem wir uns geeinigt haben, welche Daten benötigt werden, begann die Suche nach geeigneten Herausgebern der Daten. Nach einiger Internetrecherche hatten wir die Daten beisammen. <br>
+Passende APIs sind im Unterkapitel „Wetter APIs“ gelistet. Wichtig waren auch die Postleitzahlen von Österreich und die Namen der Gemeinden. Jedoch werden größere Gemeinden noch einmal in kleinere Gebiete unterteilt. Ein Beispiel in Linz: Auwiesen und Ebelsberg gehören beide zur Gemeinde Linz, haben beide die PLZ 4030 (Zentralraum Linz hätte 4020), aber es sind unterschiedliche Bezeichnung für jeweilige Gebiete. Also war es wichtig alle Bezeichnungen für eine PLZ zu wissen. Diese Unterteilung war uns wichtig, da dies oft in modernen Wetter Apps nicht beachtet wird.
 
 ### Geodaten Österreich:
 
