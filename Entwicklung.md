@@ -219,6 +219,9 @@ Diese Informationen werden später entweder direkt aus dem File gelesen, oder we
 
 Der Parser extrahiert alle Postleitzahlen aus den Daten des Umweltbundesamtes, wobei die Ortschaften hier jeweils dann eine „Location“ ergeben. Diese Daten stellten also die Grundlage dar. Jede Location enthält einen Namen, den sie aus den Daten des Umweltbundesamtes erhält, ebenso wie die Postleitzahl. Bei letzterer kann es vorkommen, das mehrere Locations sich ein und dieselbe PLZ quasi teilen. Eine eindeutige ID, besthend aus PLZ_fortlaufendeNummerInnerhalbGleicherPLZ trennt die Locations untereinander. Die Koordinaten wurden aus den Datensätzen von csv-geodaten.de entnommen. Da wir allerdings genauere Daten für Linz bzw. Linz-Umgebung hatten, wurden diese genaueren Daten verwendet, ansonsten eben jene von csv-geodaten.de. Da allerdings auch hier noch immer nicht alle PLZ’s abgedeckt waren, hatten wir uns entschlossen jene mit 0.0 Werten zu füllen. Das Land hatte immer den gleichen Wert, nämlich AT, das Länderkürzel für Österreich. Die Bundesländer wurden aus den Daten von data.gv.at entommen.
 
+### Verwendete Third-Party-Library: GSON:
+Die Library GSON, von [Google](https://github.com/google/gson) entwickelt, und unter Apache 2.0 license veröffentlicht, wurde dazu genutzt, aus den Location-Objekten, JSON-Location-Objekte zu erzeugen.
+
 ## Wetter APIs:
 Bei der Suche nach einer passenden Wetter API, haben wir darauf geachtet, dass der Service kostenlos zumindest einen Basis-Zugang bietet. Unter den vielen Wetter API’s haben wir diese 3 in die engere Auswahl genommen.
 Alle 3 bieten kostenlosen Zugang zu ihrer API. Kommerzielle Modelle bieten selbstverständlich mehr und genauere Daten.
