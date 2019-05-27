@@ -11,6 +11,7 @@ Auf der Suche nach den Grunddaten haben wir folgende Quellen gefunden:
 - Detailierte PLZ: [secure.umweltbundesamt.at](https://secure.umweltbundesamt.at/edm_portal/redaList.do;jsessionid=E7B22AD3C3FB659A9C8B12F275D510B1.edmportalnode01?seqCode=598c5vaxpkprtj&display=plain)
   TODO ERKLÄRUNG, VERÖFFENTLICHUNG & LIZENZ
 - Koordinaten zu den (meisten) Postleitzahlen [csv-geodaten.de](http://www.csv-geodaten.de/downloads/geodaten_at.csv), laut [Website](http://www.csv-geodaten.de/geokoordinaten_austria.php) freie Nutzung
+- genauere Koordinaten für Linz und Linz-Umgebung TODO Tobi
 - Postleitzahlen & Bundesländer: [data.gv.at](https://www.data.gv.at/katalog/dataset/rtr_postleitzahlen)
   Zur Verfügung gestellt von der RTR-GmbH unter der Creative Commons 4.0 Lizenz.
   Liefert folgende Daten:
