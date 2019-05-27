@@ -36,9 +36,7 @@ Parser im Backend, location.ts im frontend (zum erstellen der locations)
 
 ### Ortschaften parsen: 
 
-TODO PHILLIP: Parser erklären, Code samples, basics usw, lib
-
-
+Da wir verschieden Dateien (.json, .csv) mit für uns nützlichen Informationen hatten, musste wir eine Möglichkeit schaffen, um diese in eine Datei zusammenzufassen. Dafür wurde ein Parser implementiert. Somit sind alle relevanten Daten in einem .json Dokument, mit unserem JSON-Objekt zusammengefasst.
 
 ### Geodaten Parsen:
 
