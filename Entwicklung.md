@@ -36,7 +36,7 @@ Parser im Backend, location.ts im frontend (zum erstellen der locations)
 
 
 
-### Parser: 
+# Parser:
 
 Die ursprünglich als im .csv-Format verfügbaren Daten (Koordinaten für PLZ) von csv-geodaten.de wurden zwecks einfacherer Handhabung in das .txt-Format konvertiert.
 Alle anderen Dateien sind im .json-Format, mit Ausnahme der Daten des Umweltbundesamtes (XML) gehalten.
@@ -60,6 +60,7 @@ getter & setter
 
 }
 ```
+##Daten
 ### Ortschaft parsen:
 Die Daten des Umweltbundesamtes sehen so aus:
 
@@ -83,8 +84,22 @@ Die Daten des Umweltbundesamtes sehen so aus:
 
 Für uns nicht von Relevanz war die Gemeindenummer, der Datensatz zwischen PLZ und Name
 
+## Koordinaten parsen:
+Die Daten von csv-geodaten.de waren im .json-Fromat, und haben so ausgesehen:
 
-Der Parser extrahiert alle Postleitzahlen aus den Daten des Umweltbundesamtes, wobei die Ortschaften hier jeweils dann eine „Location“ ergeben. Diese Daten stellten also die Grundlage dar. Jede Location enthält einen Namen, den sie aus den Daten des Umweltbundesamtes erhält, ebenso wie die Postleitzahl. Bei letzterer kann es vorkommen, das mehrere Locations sich ein und dieselbe PLZ quasi teilen. Eine eindeutige ID, besthend aus PLZ_fortlaufendeNummerInnerhalbGleicherPLZ trennt die Locations untereinander. Die Koordinaten wurden aus den Datensätzen von csv-geodaten.de entnommen. Da wir allerdings genauere Daten für Linz bzw. Linz-Umgebung hatten, wurden diese genaueren Daten verwendet, ansonsten eben jene von csv-geodaten.de. Da allerdings auch hier noch immer nicht alle PLZ’s abgedeckt waren, hatten wir uns entschlossen jene mit 0.0 Werten zu füllen. Das Land hatte immer den gleichen Wert, nämlich AT, das Länderkürzel für Österreich. Die Bundesländer wurden aus den Daten von data.gv.at entommen.
+```csv
+Plz;Ort;Latitude;Longitude
+9913;"Abfaltersbach";46.7603;12.5419
+6067;"Absam";47.3;11.5
+3462;"Absdorf";48.3167;15.6167
+5441;"Abtenau";47.55;13.35
+5122;"Ach";47.5178;9.865
+2481;"Achau";48.0667;16.3833
+6215;"Achenkirch";47.5167;11.7
+4541;"Adlwang";47.9833;14.2167
+...
+```
+Wir verglichen diese Daten mit denen aus dem Umweltbundesamt anhand der PLZ und ordneten so jeder Location die Koordinaten zu.
 
 ### Geodaten Parsen:
 
@@ -199,6 +214,10 @@ So suchen wir einfach in welchem Bundesland sich die aktuelle Postleitzahl befin
 Das wiederholen wir 19.000 mal und erhalten so unsere vollständige Liste aller österreichischen Städte, Gemeinden und Ortschaften mit eignen Postleitzahlen, deren Bundesland, sowie Geolocation.
 Die Ergebnisse speichern wir in einem JSON-File, welches alle Locations Österreichs mit deren Postleitzahl, Ortsbezeichnung, Geokoordinaten und Bundesland anzeigt. 
 Diese Informationen werden später entweder direkt aus dem File gelesen, oder wenn genug Zeit bleibt durch eine REST-API per ```GET``` Request zugänglich gemacht.
+
+###Funktion:
+
+Der Parser extrahiert alle Postleitzahlen aus den Daten des Umweltbundesamtes, wobei die Ortschaften hier jeweils dann eine „Location“ ergeben. Diese Daten stellten also die Grundlage dar. Jede Location enthält einen Namen, den sie aus den Daten des Umweltbundesamtes erhält, ebenso wie die Postleitzahl. Bei letzterer kann es vorkommen, das mehrere Locations sich ein und dieselbe PLZ quasi teilen. Eine eindeutige ID, besthend aus PLZ_fortlaufendeNummerInnerhalbGleicherPLZ trennt die Locations untereinander. Die Koordinaten wurden aus den Datensätzen von csv-geodaten.de entnommen. Da wir allerdings genauere Daten für Linz bzw. Linz-Umgebung hatten, wurden diese genaueren Daten verwendet, ansonsten eben jene von csv-geodaten.de. Da allerdings auch hier noch immer nicht alle PLZ’s abgedeckt waren, hatten wir uns entschlossen jene mit 0.0 Werten zu füllen. Das Land hatte immer den gleichen Wert, nämlich AT, das Länderkürzel für Österreich. Die Bundesländer wurden aus den Daten von data.gv.at entommen.
 
 ## Wetter APIs:
 Bei der Suche nach einer passenden Wetter API, haben wir darauf geachtet, dass der Service kostenlos zumindest einen Basis-Zugang bietet. Unter den vielen Wetter API’s haben wir diese 3 in die engere Auswahl genommen.
