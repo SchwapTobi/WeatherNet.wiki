@@ -296,8 +296,6 @@ Dann haben wir uns an den Mockups orientiert und die benötigten Pages erstellt.
 
 ### Daten:
 
-### Node-Page:
-
 ### Suche:
 
 Der Tab „Suche“ besteht hauptsächlich aus zwei Komponenten: Suchleiste und einer Liste. Die Suchleiste unterscheidet bei der Eingabe zwischen PLZ und Ortschafts- und Städtenamen. Je nach Eingabe werden die Ergebnisse in der Liste angezeigt. Die Ergebnisse sind links jeweils von einem Pin flankiert.<br>
@@ -307,7 +305,16 @@ Nach klick auf einen Listeneintrag werden die jeweiligen Wetterdaten angezeigt.
 
 ### Kartenansicht:
 
-Um in die Kartenansicht
+Um in die Kartenansicht gelangen muss auf den roten Pin geklickt werden, welcher sich in der Tabbar befindet.
+Standardstandpunkt ist Linz. In die Page wurde die Google Maps Map eingefügt, weil sie die beste Übersicht bietet.
+In den Landeshauptstädten werden automatisch die Wetterstationen geladen und angezeigt. Zusätzlich werden die Radien der Nodes angezeigt.
+Bei Klick auf einen Radius werden die ID (PLZ und Bezeichnung) inklusive der Ausstattung der Node angezeigt.
+
+Bei Klick auf die ID wird man auf die Node Page weitergeleitet.
+
+### Node-Page:
+
+
 
 ### Wetter-Page:
 
