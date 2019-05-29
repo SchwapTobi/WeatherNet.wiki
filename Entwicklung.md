@@ -307,6 +307,8 @@ Nach klick auf einen Listeneintrag werden die jeweiligen Wetterdaten angezeigt.
 
 ### Kartenansicht:
 
+Um in die Kartenansicht
+
 ### Wetter-Page:
 
 
