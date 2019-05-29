@@ -316,17 +316,15 @@ Bei Klick auf die ID wird man auf die Node Page weitergeleitet.
 
 Wenn auf eine spezifische Wetterstation geklickt wird, werden die Daten Standort, Betreiber, vorhandene Sensoren und die Radius Genauigkeit angezeigt. Ganz oben wird die ID der Wetterstation angezeigt für bessere Übersicht.<br>
 Darunter die Graphiken über die Temperatur, Luftfeuchtigkeit, etc. je nachdem welche Sensoren vorhanden sind.
-
-Wird auf die Landeshauptstadt geklickt wird auf das Rathaus gepinnt, der Standort mit PLZ, Stadt, Bundesland, und Staat und die Koordinaten angegeben.<br>
-Wieder darunter die Graphen. In diesem Fall Temperatur in Grad Celsius, Luftfeuchtigkeit in Prozent, Luftdruck in Hektopascal und Niederschlag in cm pro m2.
-
-Die Graphen können jeweils vergrößert werden. Fährt man mit dem Cursor über die gekennzeichneten Punkte werden genauere Daten angegeben mit Datum, Uhrzeit und jeweiliger Temperatur. 
-
-Zusätzlich können die Graphen modifiziert werden. Zum Beispiel nur die Daten der letzten 24 Stunden im Graphen anzeigen.
-
+Die Graphen können modifiziert werden. Man kann die Datenanzeige auf gewissen Zeitspannen beschränken beziehungsweise ausweiten.
 
 ### Wetter-Page:
 
+Wird auf den Pin im Home oder auf die Landeshauptstadt in der Kartenansicht geklickt wird auf das Rathaus gepinnt, der Standort mit PLZ, Stadt, Bundesland, und Staat und die Koordinaten angegeben.
+Darunter die Graphen. In diesem Fall Temperatur in Grad Celsius, Luftfeuchtigkeit in Prozent, Luftdruck in Hektopascal und Niederschlag in cm pro m2.
+
+Die Graphen können jeweils vergrößert werden. Fährt man mit dem Cursor über die gekennzeichneten Punkte werden genauere Daten angegeben mit Datum, Uhrzeit und jeweiliger Temperatur.
+Zusätzlich können die Graphen modifiziert werden. Zum Beispiel nur die Daten der letzten 24 Stunden im Graphen anzeigen.
 
 
 
