@@ -294,7 +294,7 @@ Programmiert wird in Typescript, das das Entwickeln viel angenehmer gestaltet al
 ### Pages:
 Dann haben wir uns an den Mockups orientiert und die benötigten Pages erstellt.
 Eine Page besteht aus einer .ts-Datei, .html-Datei und einer .css- oder .scss-Datei. In der TypeScript-Datei wird beispielsweise das Verhalten von Klick-Events festgelegt und Server-Abfragen durchgeführt. Die HTML-Datei bestimmt das Aussehen der Seite, sie beschreibt welche Komponenten angezeigt werden (kann auch in TypeScript geschehen). Es wird hier quasi das Grundgerüst definiert.
-Der Headder ist wie folgt definiert:
+Der Header ist wie folgt definiert:
 ```html
 <ion-header>
   <ion-navbar>
