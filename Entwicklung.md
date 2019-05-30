@@ -295,6 +295,7 @@ Programmiert wird in Typescript, das das Entwickeln viel angenehmer gestaltet al
 Dann haben wir uns an den Mockups orientiert und die benötigten Pages erstellt. 
 
 ### Daten:
+Die Daten der Nodes werden auf einen Firebase-Server übertragen und dort gesammelt. Dies erlaubt es der WebApp eine Anfrage an diesen Server zu stellen und die Daten dann in der App aufzubereiten. Gespeichert werden die ID der Node, aktuelle Daten zum Wetter und den Sensoren sowie die Ausstattung.
 
 ### Suche:
 
