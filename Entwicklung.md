@@ -292,10 +292,12 @@ Das Ionic-Framework basiert auf Angular und bietet viele Module, die speziell f�
 Programmiert wird in Typescript, das das Entwickeln viel angenehmer gestaltet als plain Javascript (in Hinsicht auf Deklarationen, Typsicherheit, Laufzeitfehler, Modularität, usw..). Pro page wird je mindestens eine HTML und eine TS Datei benötigt, die Styles werden in einer SCSS bzw CSS Datei gespeichert.
 
 ### Pages:
-Dann haben wir uns an den Mockups orientiert und die benötigten Pages erstellt. 
+Dann haben wir uns an den Mockups orientiert und die benötigten Pages erstellt.
+Eine Page besteht aus einer .ts-Datei, .html-Datei und einer .css- oder .scss-Datei. In der TypeScript-Datei wird beispielsweise das Verhalten von Klick-Events festgelegt und Server-Abfragen durchgeführt. Die HTML-Datei bestimmt das Aussehen der Seite, sie beschreibt welche Komponenten angezeigt werden (kann auch in TypeScript geschehen). Es wird hier quasi das Grundgerüst definiert.
+
 
 ### Daten:
-Die Daten der Nodes werden auf einen Firebase-Server übertragen und dort gesammelt. Dies erlaubt es der WebApp eine Anfrage an diesen Server zu stellen und die Daten dann in der App aufzubereiten. Gespeichert werden die ID der Node, aktuelle Daten zum Wetter und den Sensoren sowie die Ausstattung.
+Die Daten der Nodes werden auf einen Firebase-Server übertragen und dort gesammelt. Dies erlaubt es der WebApp eine Anfrage an diesen Server zu stellen und die Daten dann in der App aufzubereiten. Gespeichert werden die ID der Node, aktuelle Daten zum Wetter und von den Sensoren. TODO Ergänzung(?)
 
 ### Suche:
 
