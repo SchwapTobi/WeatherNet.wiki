@@ -310,7 +310,7 @@ eigentlicher Inhalt
 </ion-content>
 ```
 
-
+Das Design wird durch die (S)CSS-Datei festgelegt; hier werden der '''html style ''' und anderes bestimmt.
 
 ### Daten:
 Die Daten der Nodes werden auf einen Firebase-Server übertragen und dort gesammelt. Dies erlaubt es der WebApp eine Anfrage an diesen Server zu stellen und die Daten dann in der App aufzubereiten. Gespeichert werden die ID der Node, aktuelle Daten zum Wetter und von den Sensoren. TODO Ergänzung(?)
