@@ -32,7 +32,6 @@ Auf der Suche nach den Grunddaten haben wir folgende Quellen gefunden:
 
 
 
-Parser im Backend, location.ts im frontend (zum erstellen der locations)
 
 
 
