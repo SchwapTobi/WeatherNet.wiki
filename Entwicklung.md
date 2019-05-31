@@ -344,5 +344,11 @@ Darunter die Graphen. In diesem Fall Temperatur in Grad Celsius, Luftfeuchtigkei
 Die Graphen können jeweils vergrößert werden. Fährt man mit dem Cursor über die gekennzeichneten Punkte werden genauere Daten angegeben mit Datum, Uhrzeit und jeweiliger Temperatur.
 Zusätzlich können die Graphen modifiziert werden. Zum Beispiel nur die Daten der letzten 24 Stunden im Graphen anzeigen.
 
+# Weitere geplante Schritte
+1. Einstellungen
+2. Standort-Einstellungen
+3. eigenen Standort auf Karte auswählen
+4. Preference-Settings
+
 
 
